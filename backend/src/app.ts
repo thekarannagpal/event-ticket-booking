@@ -1,6 +1,8 @@
 ﻿import express from 'express';
 import cors from 'cors';
 import authRoutes from './routes/auth';
+import eventRoutes from './routes/events';
+import bookingRoutes from './routes/bookings';
 
 export function createApp() {
   const app = express();
@@ -9,6 +11,8 @@ export function createApp() {
 
   app.get('/api/health', (_req, res) => res.json({ ok: true }));
   app.use('/api/auth', authRoutes);
+  app.use('/api/events', eventRoutes);
+  app.use('/api', bookingRoutes);
 
   app.use((err: any, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
     console.error(err);
