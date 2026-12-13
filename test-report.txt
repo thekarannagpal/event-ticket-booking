@@ -1,0 +1,9 @@
+
+> event-ticket-booking-api@1.0.0 test
+> jest --runInBand
+
+Test Suites: 3 passed, 3 total
+Tests:       24 passed, 24 total
+Snapshots:   0 total
+Time:        6.624 s
+Ran all test suites.
