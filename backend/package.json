@@ -1,20 +1,26 @@
 {
-  "name": "backend",
+  "name": "event-ticket-booking-api",
   "version": "1.0.0",
-  "description": "",
+  "description": "REST API for the Event Ticket Booking System",
   "main": "dist/index.js",
   "scripts": {
     "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
     "build": "tsc",
     "start": "node dist/index.js",
-    "test": "jest --runInBand"
+    "test": "jest --runInBand",
+    "test:coverage": "jest --runInBand --coverage"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "express",
+    "typescript",
+    "sqlite",
+    "jwt",
+    "tdd"
+  ],
+  "author": "Karan Nagpal",
+  "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
-    "@types/better-sqlite3": "^9.6.0",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/jest": "^30.0.0",
@@ -33,7 +39,9 @@
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "jsonwebtoken": "^9.0.3",
-    "zod": "^4.6.7"
+    "jsonwebtoken": "^9.0.3"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }
